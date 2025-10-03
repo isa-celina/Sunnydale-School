@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sunnydale School</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f5f5f5;
+      color: #2c3e50;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      color: #2b404e;
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-top: 40px;
+      margin-bottom: 15px;
+      font-weight: 600;
+      border-bottom: 1px solid #dcdcdc;
+      padding-bottom: 5px;
+      color: #1a2e3b;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+    }
+
+    #mission-statement {
+      color: #2c3e50;
+    }
+
+    #upcoming-events {
+      background-color: #f0f4f8;
+      padding: 25px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 15px;
+    }
+
+    li {
+      background-color: #ffffff;
+      padding: 15px;
+      margin-bottom: 10px;
+      border-left: 4px solid #5d7285;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .outdoor {
+      border-left-color: #3b7d7d;
+    }
+
+    .date {
+      font-weight: 600;
+      color: #7f1d1d;
+    }
+
+    .section {
+      margin-top: 40px;
+      background-color: #e9ecef;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .section p {
+      font-size: 1rem;
+    }
+
+    p[title] {
+      cursor: help;
+      transition: color 0.3s ease;
+    }
+
+    p[title]:hover {
+      color: #2c3e50;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.4rem;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      .section {
+        padding: 20px;
+
+        
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Sunnydale School</h1>
+    <p>Welcome to Sunnydale School, dedicated to fostering a love of learning in every student.</p>
+     <img src="./Externo.png" width="250px" height="250px" alt="Ambiente Externo">
+     <img src="./Patio.png" width="250px" height="250px" alt="Ambiente Externo">
+     <img src="./Interno.png" width="250px" height="250px" alt="Ambiente Externo">
+
+    <h2 id="mission-statement">Mission Statement</h2>
+    <p>Our mission is to provide a quality education that prepares all children for a successful future.</p>
+     <img src="./Aula1.png" width="375px" height="250px" alt="Professores Explicando">
+     <img src="./Aula2.png" width="375px" height="250px" alt="Aluno Estudando">
+    <h2 id="upcoming-events">Upcoming Events</h2>
+    <ul>
+      <li>Science Fair – <span class="date">June 10</span></li>
+      <li class="outdoor" title="Event Type: Outdoor">Art Exhibition – <span class="date">June 15</span></li>
+      <li class="outdoor" data-event-type="outdoor" title="Event Type: Outdoor">Sports Day – <span class="date">June 20</span></li>
+    </ul>
+
+    <div class="section">
+      <h2 id="contact">Contact Us</h2>
+      <p title="Email us at info@sunnydaleschool.com">Email: info@sunnydaleschool.com</p>
+      <p title="Call us at 555-1234">Phone: 555-1234</p>
+    </div>
+  </div>
+</body>
+</html>
